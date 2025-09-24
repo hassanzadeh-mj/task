@@ -1,24 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# پروژه لیست ارزهای دیجیتال
 
-## Getting Started
+این پروژه یک اپلیکیشن Next.js است که لیست ارزهای دیجیتال را از API CoinMarketCap دریافت و نمایش می‌دهد.
 
-First, run the development server:
+## ویژگی‌ها
+
+- نمایش لیست ارزهای دیجیتال با pagination
+- کش کردن داده‌ها با IndexedDB
+- استفاده از React Query برای مدیریت state
+- رابط کاربری responsive با Tailwind CSS
+- پشتیبانی از RTL (راست به چپ)
+
+## تکنولوژی‌های استفاده شده
+
+- **Next.js 15** - فریمورک React
+- **React Query** - مدیریت state و cache
+- **Tailwind CSS** - استایل‌دهی
+- **TypeScript** - تایپ‌گذاری
+- **Axios** - درخواست‌های HTTP
+- **IndexedDB** - کش محلی
+
+## نصب و راه‌اندازی
+
+ابتدا dependencies را نصب کنید:
+
+```bash
+npm install
+```
+
+سپس سرور development را اجرا کنید:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+اپلیکیشن در [http://localhost:3000](http://localhost:3000) در دسترس خواهد بود.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ساختار پروژه
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/                    # صفحات Next.js
+├── components/             # کامپوننت‌های React
+├── lib/
+│   └── crypto/            # منطق مربوط به کریپتو
+│       ├── api/           # API calls و hooks
+│       └── types/         # TypeScript types
+└── shared/                # فایل‌های مشترک
+    ├── api/               # تنظیمات Axios
+    ├── styles/            # استایل‌های CSS
+    └── utils/             # utility functions
+```
 
 ## Learn More
 
