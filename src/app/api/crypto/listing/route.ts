@@ -28,7 +28,6 @@ export async function GET(request: NextRequest) {
     }
 
     const data = await response.json();
-    console.log('API response received:', data?.data?.cryptoCurrencyList?.length || 0, 'coins');
     
     return NextResponse.json(data, {
       headers: {
@@ -64,3 +63,5 @@ export async function OPTIONS() {
     },
   });
 }
+
+

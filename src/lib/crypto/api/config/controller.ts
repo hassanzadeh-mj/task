@@ -35,7 +35,13 @@ const cryptoController = {
 
     const url = endpoints.listing;
     
-      const res = await api.get(url, { params });
+      const res = await api.get(url, { 
+        params,
+        headers: {
+          'Accept': 'application/json',
+          'X-Requested-With': 'XMLHttpRequest',
+        }
+      });
       const raw = res.data?.data?.cryptoCurrencyList ?? res.data?.data ?? [];
       
       const coins = (raw as unknown[]).map((c) => {
